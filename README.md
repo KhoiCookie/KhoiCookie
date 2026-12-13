@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="yo, KhoiCookie"></picture>
 
-<a href="https://github.com/we-are-wildin/.github"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-github-dark.svg"><img src="assets/project-github-light.svg" width="49%" alt=".github"></picture></a>
+<a href="https://github.com/KhoiCookie/cursor-trailblazer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cursor-trailblazer-dark.svg"><img src="assets/project-cursor-trailblazer-light.svg" width="49%" alt="cursor-trailblazer"></picture></a>&nbsp;<a href="https://github.com/KhoiCookie/notepad-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-notepad-dark.svg"><img src="assets/project-notepad-light.svg" width="49%" alt="notepad-"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

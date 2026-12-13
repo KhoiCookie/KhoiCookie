@@ -1,17 +1,21 @@
 {
- "key": "6f872c67",
+ "key": "138807d2",
  "stars": 2,
- "contributions": 33,
- "repos": 2,
+ "contributions": 42,
+ "repos": 3,
  "followers": 0,
  "languages": [
   [
    "C++",
-   73700
+   81138
+  ],
+  [
+   "Rust",
+   6855
   ],
   [
    "C",
-   620
+   659
   ]
  ],
  "days": [
@@ -91,7 +95,7 @@
   ],
   [
    {
-    "c": 1,
+    "c": 10,
     "day": 13,
     "today": true
    },
@@ -107,7 +111,26 @@
   "current": 2,
   "longest": 2
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "cursor-trailblazer",
+   "url": "https://github.com/KhoiCookie/cursor-trailblazer",
+   "text": "Customizable custom cursor engine for Windows. When we mean customizable, we mean it.",
+   "fork": false,
+   "stars": 2,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "notepad-",
+   "url": "https://github.com/KhoiCookie/notepad-",
+   "text": "It is literally just a text box that you type in. Surprised, huh?",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  }
+ ],
  "all": [
   {
    "name": "cursor-trailblazer",
@@ -116,6 +139,15 @@
    "fork": false,
    "stars": 2,
    "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "notepad-",
+   "url": "https://github.com/KhoiCookie/notepad-",
+   "text": "It is literally just a text box that you type in. Surprised, huh?",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {
