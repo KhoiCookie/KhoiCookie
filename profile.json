@@ -1,95 +1,105 @@
 {
   "version": 1,
   "login": "KhoiCookie",
-  "seed": "#543422",
+  "seed": "#A0B6E4",
   "seedFromAvatar": true,
-  "scheme": "vibrant",
+  "scheme": "fidelity",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
-    "projects",
     "socials",
-    "stats",
-    "about",
     "stack",
+    "about",
+    "stats",
     "streak",
     "wave",
-    "buttons"
+    "buttons",
+    "projects"
   ],
-  "hidden": [],
+  "hidden": [
+    "projects"
+  ],
   "hero": {
-    "greeting": "yo,",
+    "greeting": "Meow! I am",
     "name": "",
-    "subtitle": "we are always doing some bullshi you may never see coming",
+    "subtitle": "Sac the Rook. Now.",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "location_on",
-        "label": "Neptune"
-      },
-      {
         "icon": "code",
-        "label": "Yes"
+        "label": "Luau · JSON"
       },
       {
-        "icon": "psychology",
-        "label": "99.7% insane"
+        "icon": "location_on",
+        "label": "Vietnam"
+      },
+      {
+        "icon": "cake",
+        "label": "22nd August"
       }
     ]
   },
   "about": {
-    "title": "about whatever the fuck we do",
+    "title": "About me",
     "items": [
       {
         "icon": "person",
-        "label": "we make shit programs youll probably need but probably dont"
+        "label": "UI/UX Designer"
       },
       {
-        "icon": "brand:claudecode",
-        "label": "ANY language"
+        "icon": "code",
+        "label": "Frontend "
       },
       {
-        "icon": "brand:claude",
-        "label": "with the power of claude"
+        "icon": "palette",
+        "label": "Loves detailed interfaces"
       }
     ]
   },
   "stack": {
-    "title": "Claude",
+    "title": "Tech stack",
     "groups": [
       {
-        "title": "Claude",
+        "title": "Main",
         "items": [
           {
-            "icon": "brand:claude",
-            "label": "Claude"
+            "icon": "brand:luau",
+            "label": "Luau"
           },
           {
-            "icon": "brand:claude",
-            "label": "Claude"
+            "icon": "brand:json",
+            "label": "JSON"
           },
           {
-            "icon": "brand:claude",
-            "label": "Claude"
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:lua",
+            "label": "Lua"
           }
         ]
       },
       {
-        "title": "Claude",
+        "title": "Tools",
         "items": [
           {
-            "icon": "brand:claudecode",
-            "label": "Claude Code"
+            "icon": "brand:robloxstudio",
+            "label": "Roblox Studio"
           },
           {
-            "icon": "brand:claudecode",
-            "label": "Claude Code"
+            "icon": "format_paint",
+            "label": "Paint.NET"
           },
           {
-            "icon": "brand:claudecode",
-            "label": "Claude Code"
+            "icon": "brand:notepadplusplus",
+            "label": "Notepad++"
           }
         ]
       }
@@ -114,13 +124,30 @@
     "showLanguages": true
   },
   "streak": {
-    "title": "set everything on fire",
-    "current": "fire we used",
-    "longest": "highest total",
-    "days": "liters"
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
   },
   "socials": {
-    "items": [],
+    "items": [
+      {
+        "icon": "brand:gravatar",
+        "url": "https://gravatar.com/khoicookie"
+      },
+      {
+        "icon": "brand:youtube",
+        "url": "https://www.youtube.com/@KhoiCookie"
+      },
+      {
+        "icon": "brand:tiktok",
+        "url": "https://www.tiktok.com/@khoicookie"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:khoicookiewastaken@gmail.com"
+      }
+    ],
     "variant": "chip",
     "fill": "tonal",
     "card": true
@@ -130,7 +157,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "https://khoicookie.neocities.org",
         "style": "filled"
       },
       {
