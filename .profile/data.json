@@ -1,53 +1,20 @@
 {
- "key": "2ce56f42",
- "stars": 0,
- "contributions": 24,
+ "key": "6f872c67",
+ "stars": 2,
+ "contributions": 33,
  "repos": 2,
  "followers": 0,
  "languages": [
   [
    "C++",
-   21879
+   73700
+  ],
+  [
+   "C",
+   620
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -117,14 +84,27 @@
     "today": false
    },
    {
-    "c": 11,
+    "c": 19,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 2
  },
  "pins": [],
@@ -134,7 +114,7 @@
    "url": "https://github.com/KhoiCookie/cursor-trailblazer",
    "text": "Customizable custom cursor engine for Windows. When we mean customizable, we mean it.",
    "fork": false,
-   "stars": 0,
+   "stars": 2,
    "language": "C++",
    "topics": []
   },
