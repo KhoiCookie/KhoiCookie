@@ -2,24 +2,22 @@
   "version": 1,
   "login": "KhoiCookie",
   "seed": "#A0B6E4",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "fidelity",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
+    "projects",
     "socials",
-    "stack",
-    "about",
-    "stats",
     "streak",
+    "stats",
+    "about",
+    "stack",
     "wave",
-    "buttons",
-    "projects"
+    "buttons"
   ],
-  "hidden": [
-    "projects"
-  ],
+  "hidden": [],
   "hero": {
     "greeting": "Meow! I am",
     "name": "",
@@ -28,11 +26,11 @@
     "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "code",
+        "icon": "brand:luau",
         "label": "Luau · JSON"
       },
       {
-        "icon": "location_on",
+        "icon": "star",
         "label": "Vietnam"
       },
       {
@@ -50,7 +48,7 @@
       },
       {
         "icon": "code",
-        "label": "Frontend "
+        "label": "Frontend"
       },
       {
         "icon": "palette",
@@ -59,10 +57,10 @@
     ]
   },
   "stack": {
-    "title": "Tech stack",
+    "title": "What I use / code in",
     "groups": [
       {
-        "title": "Main",
+        "title": "Code",
         "items": [
           {
             "icon": "brand:luau",
@@ -83,6 +81,10 @@
           {
             "icon": "brand:lua",
             "label": "Lua"
+          },
+          {
+            "icon": "brand:luanti",
+            "label": "Luanti"
           }
         ]
       },
@@ -107,9 +109,19 @@
   },
   "projects": {
     "source": "pinned",
-    "repos": [],
-    "overrides": {},
-    "empty": "No description yet.",
+    "repos": [
+      "cursor-trailblazer",
+      "notepad-"
+    ],
+    "overrides": {
+      "cursor-trailblazer": {
+        "icon": "highlight_mouse_cursor"
+      },
+      "notepad-": {
+        "icon": "notes"
+      }
+    },
+    "empty": "Meow",
     "fork": "Fork"
   },
   "stats": {
@@ -146,6 +158,10 @@
       {
         "icon": "brand:gmail",
         "url": "mailto:khoicookiewastaken@gmail.com"
+      },
+      {
+        "icon": "brand:chessdotcom",
+        "url": "https://www.chess.com/member/khoicookie"
       }
     ],
     "variant": "chip",
@@ -157,7 +173,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://khoicookie.neocities.org",
+        "url": "https://khoicookie.xo.je/",
         "style": "filled"
       },
       {
