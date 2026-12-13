@@ -1,17 +1,13 @@
 {
- "key": "bbc2f15",
+ "key": "b77a3964",
  "stars": 2,
- "contributions": 43,
- "repos": 3,
+ "contributions": 51,
+ "repos": 2,
  "followers": 0,
  "languages": [
   [
    "C++",
    81138
-  ],
-  [
-   "Rust",
-   6855
   ],
   [
    "C",
@@ -95,7 +91,7 @@
   ],
   [
    {
-    "c": 11,
+    "c": 19,
     "day": 13,
     "today": true
    },
@@ -123,7 +119,7 @@
   },
   {
    "name": "notepad-",
-   "url": "https://github.com/KhoiCookie/notepad-",
+   "url": "https://github.com/we-are-wildin/notepad-",
    "text": "It is literally just a text box that you type in. Surprised, huh?",
    "fork": false,
    "stars": 0,
@@ -139,15 +135,6 @@
    "fork": false,
    "stars": 2,
    "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "notepad-",
-   "url": "https://github.com/KhoiCookie/notepad-",
-   "text": "It is literally just a text box that you type in. Surprised, huh?",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
    "topics": []
   },
   {
