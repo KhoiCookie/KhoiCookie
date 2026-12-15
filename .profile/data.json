@@ -1,9 +1,9 @@
 {
- "key": "63da6e34",
- "stars": 2,
- "contributions": 101,
+ "key": "ade0ae7b",
+ "stars": 5,
+ "contributions": 104,
  "repos": 4,
- "followers": 0,
+ "followers": 1,
  "languages": [
   [
    "C++",
@@ -109,7 +109,7 @@
     "today": false
    },
    {
-    "c": 14,
+    "c": 17,
     "day": 15,
     "today": true
    },
@@ -129,7 +129,7 @@
    "url": "https://github.com/KhoiCookie/cursor-trailblazer",
    "text": "Customizable custom cursor engine for Windows. When we mean customizable, we mean it.",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "C++",
    "topics": []
   },
@@ -138,7 +138,7 @@
    "url": "https://github.com/KhoiCookie/Mart-Desktop-Pet",
    "text": "Mart as your desktop pet! He may play with your cursor. A lot.",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "C++",
    "topics": []
   },
@@ -147,7 +147,7 @@
    "url": "https://github.com/KhoiCookie/GIFView",
    "text": "Extremely lightweight, EXE-only with frame analyze tools.",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Rust",
    "topics": []
   },
@@ -156,7 +156,7 @@
    "url": "https://github.com/we-are-wildin/notepad-",
    "text": "It is literally just a text box that you type in. Surprised, huh?",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Rust",
    "topics": []
   },
@@ -165,7 +165,7 @@
    "url": "https://github.com/we-are-wildin/THE-ROOOOOOOOK",
    "text": "Click the rook.",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Rust",
    "topics": []
   }
@@ -176,7 +176,7 @@
    "url": "https://github.com/KhoiCookie/cursor-trailblazer",
    "text": "Customizable custom cursor engine for Windows. When we mean customizable, we mean it.",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "C++",
    "topics": []
   },
@@ -185,7 +185,7 @@
    "url": "https://github.com/KhoiCookie/GIFView",
    "text": "Extremely lightweight, EXE-only with frame analyze tools.",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Rust",
    "topics": []
   },
@@ -194,7 +194,7 @@
    "url": "https://github.com/KhoiCookie/Mart-Desktop-Pet",
    "text": "Mart as your desktop pet! He may play with your cursor. A lot.",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "C++",
    "topics": []
   },
