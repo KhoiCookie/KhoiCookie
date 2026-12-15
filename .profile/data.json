@@ -1,13 +1,17 @@
 {
- "key": "b540e2d2",
+ "key": "63da6e34",
  "stars": 2,
- "contributions": 94,
- "repos": 3,
+ "contributions": 101,
+ "repos": 4,
  "followers": 0,
  "languages": [
   [
    "C++",
    195589
+  ],
+  [
+   "Rust",
+   79516
   ],
   [
    "Python",
@@ -105,7 +109,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 14,
     "day": 15,
     "today": true
    },
@@ -139,6 +143,15 @@
    "topics": []
   },
   {
+   "name": "GIFView",
+   "url": "https://github.com/KhoiCookie/GIFView",
+   "text": "Extremely lightweight, EXE-only with frame analyze tools.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
    "name": "notepad-",
    "url": "https://github.com/we-are-wildin/notepad-",
    "text": "It is literally just a text box that you type in. Surprised, huh?",
@@ -165,6 +178,15 @@
    "fork": false,
    "stars": 2,
    "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "GIFView",
+   "url": "https://github.com/KhoiCookie/GIFView",
+   "text": "Extremely lightweight, EXE-only with frame analyze tools.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {
