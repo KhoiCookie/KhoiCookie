@@ -1,5 +1,5 @@
 {
- "key": "ddb40f97",
+ "key": "3268f358",
  "stars": 5,
  "contributions": 112,
  "repos": 4,
@@ -122,9 +122,13 @@
    {
     "c": 2,
     "day": 18,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 19,
+    "today": true
+   }
   ]
  ],
  "streak": {
